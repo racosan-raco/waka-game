@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>貴族は和歌がわからない</title>
+<meta name="claude:search" content="古文の文法を解きながら、貴族から頼まれた二十首の和歌集を一首ずつ完成させる学習ゲーム。難易度の選択、苦手分野の復習、文法のやさしい解説つき。問題に正解すると巻物の空欄に和歌が書き込まれ、完成した歌が自分の和歌集に収録される。濃紺の背景に和紙の巻物と朱印のデザイン。高校古文、百人一首、助動詞・掛詞の学習アプリとも呼べる。">
+<meta name="description" content="高校古文の学習ゲーム。文法問題を解いて、貴族から頼まれた和歌集を完成させよう。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="brand"><span class="mon" aria-hidden="true">歌</span><span>貴族は和歌がわからない</span></div>
+    <nav class="tabs" aria-label="画面の切り替え">
+      <button type="button" class="tab" data-tab="home">文机</button>
+      <button type="button" class="tab" data-tab="collection">和歌集</button>
+      <button type="button" class="tab" data-tab="glossary">文法</button>
+      <button type="button" class="tab" data-tab="records">記録</button>
+    </nav>
+  </header>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div id="overlay" class="overlay"></div>
+<noscript><p style="padding:24px;color:#e8e5dc">このゲームはJavaScriptを有効にして遊んでください。</p></noscript>
+<script src="data/waka.js"></script>
+<script src="data/story.js"></script>
+<script src="data/glossary.js"></script>
+<script src="data/tutorial.js"></script>
+<script src="data/keigo.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
