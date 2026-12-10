@@ -258,3 +258,12 @@ dl.meta dd{margin:0}
   dl.meta dd{margin-bottom:8px}
 }
 [hidden]{display:none !important}
+/* 表が窓からはみ出さないようにする（はみ出す分は表の中で横にスクロール） */
+.modal,.modal>*,.modal .gsec,.modal .tut-unit,.modal .tcard,.tscroll{min-width:0;max-width:100%}
+.modal{overflow-x:hidden}
+/* 横にスクロールできる表：続きがある側に影を出す */
+.tscroll{background:linear-gradient(to right,var(--ink-2) 30%,transparent) left center/32px 100% no-repeat local,linear-gradient(to left,var(--ink-2) 30%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.45),transparent) left center/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.45),transparent) right center/12px 100% no-repeat scroll,var(--ink-2)}
+@media (max-width:600px){
+  .gtable:not(:has(thead th:nth-child(4))) th,.gtable:not(:has(thead th:nth-child(4))) td{white-space:normal;padding:8px 9px}
+  .gtable:not(:has(thead th:nth-child(4))) td:last-child{min-width:0}
+}
